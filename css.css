@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    padding: 20px;
+    background-color: #060325;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.por{
+    display: flex;
+    margin: auto auto;
+    width: 22%;
+    padding: 20px;
+    font-size: 1.5rem;
+    color: #cecece;
+}
+
+.arriba{
+    display: flex;
+    height: auto;
+    gap: 30px;
+    width: 50%;
+    margin: auto auto;
+}
+
+.image{
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+}
+
+.image img{
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+}
+
+.text{
+    height: 200px;
+    margin-top: 30px;
+}
+
+.text h2{
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: #120052;
+    color: #fff;
+    border-radius: 20px;
+    font-size: 3rem;
+    margin: 10px !important;
+}
+
+.text p{
+    font-size: 1.2rem;
+    margin: 10px !important;
+    padding-left: 15px;
+    color: #cecece;
+}
+
+
+
+.text button{
+    font-size: 1.1rem;
+    margin: 18px !important;
+    border-radius: 10px;
+    background-color: #120052;
+    color: aliceblue;
+    padding-right: 15px;
+}
+
+.proy{
+    display: flex;
+    gap: 30px;
+    width: 80%;
+    margin: auto auto;
+}
+
+.titu{
+    display: flex;
+    color: #cecece;
+    font-size: 1.6rem;
+    width: 8%;
+    margin: auto auto;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.card1{
+    margin: auto auto;
+    width: 30%;
+    background-color: #120052;
+    text-align: justify;
+    padding: 20px;
+    height: 500px;
+}
+
+.card1 h2{
+    text-align: center;
+    color: #fff;
+}
+
+.card1 img{
+    display: flex;
+    margin: auto auto;
+    width: 300px;
+    height: 220px;
+}
+
+.card1 p{
+    color: #cecece;
+}
+
+
+.card1 button{
+    font-size: 1.1rem;
+    margin: 5px !important;
+    border-radius: 10px;
+    background-color: #120052;
+    color: aliceblue;
+}
+
+.contact-section{
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: auto auto;
+    color: #fff;
+}
+
+.contact-section h3{
+    color: #cecece;
+    font-size: 1.6rem;
+}
